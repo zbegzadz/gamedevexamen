@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\zakib\\Desktop\\UnityGame\\examenopdrachtzaki\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{733B146E-16CE-AE87-6FB0-A5CB1A356421}|Assembly-CSharp.csproj|c:\\users\\zakib\\desktop\\unitygame\\examenopdrachtzaki\\assets\\scripts\\rocketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{733B146E-16CE-AE87-6FB0-A5CB1A356421}|Assembly-CSharp.csproj|C:\\Users\\zakib\\Desktop\\UnityGame\\examenopdrachtzaki\\assets\\scripts\\rocketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{733B146E-16CE-AE87-6FB0-A5CB1A356421}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rocketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{733B146E-16CE-AE87-6FB0-A5CB1A356421}|Assembly-CSharp.csproj|c:\\users\\zakib\\desktop\\unitygame\\examenopdrachtzaki\\assets\\scripts\\vloer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{733B146E-16CE-AE87-6FB0-A5CB1A356421}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\vloer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{733B146E-16CE-AE87-6FB0-A5CB1A356421}|Assembly-CSharp.csproj|C:\\Users\\zakib\\Desktop\\UnityGame\\examenopdrachtzaki\\assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{733B146E-16CE-AE87-6FB0-A5CB1A356421}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +22,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Vloer.cs",
+              "DocumentMoniker": "C:\\Users\\zakib\\Desktop\\UnityGame\\examenopdrachtzaki\\Assets\\Scripts\\Vloer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Vloer.cs",
+              "ToolTip": "C:\\Users\\zakib\\Desktop\\UnityGame\\examenopdrachtzaki\\Assets\\Scripts\\Vloer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Vloer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T14:17:00.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CameraController.cs",
+              "DocumentMoniker": "C:\\Users\\zakib\\Desktop\\UnityGame\\examenopdrachtzaki\\Assets\\Scripts\\CameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraController.cs",
+              "ToolTip": "C:\\Users\\zakib\\Desktop\\UnityGame\\examenopdrachtzaki\\Assets\\Scripts\\CameraController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T09:56:33.025Z"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +57,7 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\RocketController.cs",
               "ToolTip": "C:\\Users\\zakib\\Desktop\\UnityGame\\examenopdrachtzaki\\Assets\\Scripts\\RocketController.cs",
               "RelativeToolTip": "Assets\\Scripts\\RocketController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-02T14:14:55.777Z",
               "EditorCaption": ""

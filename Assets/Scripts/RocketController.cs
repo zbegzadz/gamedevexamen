@@ -3,13 +3,22 @@ using UnityEngine.SceneManagement;
 
 public class RocketController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-
     public float speed = 10f;
-    public float targetDistance = 100f;
+    public float targetDistance = 2000f;
+
+    public float xLimit = 20f;
+    public float zMin = -10f;
+    public float zMax = 10f;
 
     private float distanceTravelled = 0f;
     private bool gameEnded = false;
+    private Rigidbody rb;
+    private Vector3 movement;
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody>();
+    }
 
     void Update()
     {
@@ -18,8 +27,7 @@ public class RocketController : MonoBehaviour
         float moveX = Input.GetAxis("Horizontal");
         float moveZ = Input.GetAxis("Vertical");
 
-        Vector3 move = new Vector3(moveX, 0, moveZ) * speed * Time.deltaTime;
-        transform.Translate(move);
+        movement = new Vector3(moveX, 0f, moveZ).normalized;
 
         distanceTravelled += speed * Time.deltaTime;
 
@@ -27,6 +35,19 @@ public class RocketController : MonoBehaviour
         {
             WinGame();
         }
+    }
+
+    void FixedUpdate()
+    {
+        if (gameEnded) return;
+
+        Vector3 newPosition = rb.position + movement * speed * Time.fixedDeltaTime;
+
+        // Grenzen toepassen
+        newPosition.x = Mathf.Clamp(newPosition.x, -xLimit, xLimit);
+        newPosition.z = Mathf.Clamp(newPosition.z, zMin, zMax);
+
+        rb.MovePosition(newPosition);
     }
 
     void OnCollisionEnter(Collision collision)
