@@ -26,7 +26,6 @@ public class ObstacleSpawner : MonoBehaviour
             timer = 0f;
         }
 
-        // Moeilijkheid verhogen
         if (spawnInterval > minSpawnInterval)
         {
             spawnInterval -= difficultyIncreaseRate * Time.deltaTime;

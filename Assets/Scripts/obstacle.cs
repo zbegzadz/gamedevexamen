@@ -5,6 +5,7 @@ public class obstacle : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     public float moveSpeed = 10f;
+    public float despawnZ = -30f;
 
     void Start()
     {
@@ -15,8 +16,7 @@ public class obstacle : MonoBehaviour
     void Update()
     {
         transform.position += Vector3.back * moveSpeed * Time.deltaTime;
-
-        if (transform.position.z < -100f)
+        if (transform.position.z < despawnZ)
         {
             Destroy(gameObject);
         }
