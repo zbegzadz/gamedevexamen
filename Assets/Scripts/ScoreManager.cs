@@ -3,38 +3,50 @@ using UnityEngine;
 
 public class ScoreManager : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-
     public static ScoreManager instance;
-
+    public TextMeshProUGUI scoreText; // koppel je TMP Text element hier
     public int score = 0;
-    public TextMeshProUGUI scoreText;
 
     void Awake()
     {
-        instance = this;
+        if (instance == null)
+        {
+            instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+
+        UpdateScoreUI(); 
     }
 
-    void Start()
-    {
-        UpdateScoreUI();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
+  
     public void AddScore(int amount)
     {
         score += amount;
+        UpdateScoreUI(); // update TMP element
+    }
+
+    public int GetScore()
+    {
+        return score;
+    }
+
+    // Optioneel: reset score bij nieuw spel
+    public void ResetScore()
+    {
+        score = 0;
         UpdateScoreUI();
     }
 
-    void UpdateScoreUI()
+    // Update het TMP Text element
+    private void UpdateScoreUI()
     {
-        scoreText.text = "Score: " + score;
+        if (scoreText != null)
+        {
+            scoreText.text = "Score: " + score;
+        }
     }
-
 }

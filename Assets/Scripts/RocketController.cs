@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Audio;
 using UnityEngine.SceneManagement;
 
 public class RocketController : MonoBehaviour
@@ -14,6 +15,7 @@ public class RocketController : MonoBehaviour
     private bool gameEnded = false;
     private Rigidbody rb;
     private Vector3 movement;
+
 
     void Start()
     {
@@ -43,7 +45,6 @@ public class RocketController : MonoBehaviour
 
         Vector3 newPosition = rb.position + movement * speed * Time.fixedDeltaTime;
 
-        // Grenzen toepassen
         newPosition.x = Mathf.Clamp(newPosition.x, -xLimit, xLimit);
         newPosition.z = Mathf.Clamp(newPosition.z, zMin, zMax);
 
@@ -55,6 +56,7 @@ public class RocketController : MonoBehaviour
         if (collision.gameObject.CompareTag("Obstacle"))
         {
             LoseGame();
+
         }
     }
 

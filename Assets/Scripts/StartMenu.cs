@@ -1,19 +1,20 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UIElements;
 
 public class StartMenu : MonoBehaviour
 {
- 
-    public void StartGame()
+    void OnEnable()
+    {
+        var root = GetComponent<UIDocument>().rootVisualElement;
+
+        Button startButton = root.Q<Button>("StartGame");
+
+        startButton.clicked += StartGame;
+    }
+
+    void StartGame()
     {
         SceneManager.LoadScene("MainScene");
     }
-
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }
-

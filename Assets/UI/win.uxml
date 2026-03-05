@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 1; background-color: rgb(0, 0, 22); align-items: center; align-self: auto; align-content: flex-start; background-image: url(&quot;project://database/Assets/Images/8-2-confetti-png-hd.png?fileID=2800000&amp;guid=99f99806fd2adca41996565477c32421&amp;type=3#8-2-confetti-png-hd&quot;);">
+        <ui:Button text="Start Game" name="StartGame" style="background-color: rgb(105, 112, 135); color: rgb(255, 255, 255); bottom: -231px; max-width: 164px; align-self: center;" />
+        <ui:Label text="YOU WON!" style="color: rgb(0, 255, 7); bottom: -78px; align-self: center; font-size: 18px; -unity-font-style: bold; top: 14px; align-items: center;" />
+        <ui:Label text="&#10;" name="FinalScoreLabel" style="color: rgb(0, 159, 255); bottom: -78px; align-self: center; font-size: 12px; top: 104px; left: 0;" />
+    </ui:VisualElement>
+</ui:UXML>
